@@ -1,0 +1,6 @@
+{
+  "name": "Nourish Your English",
+  "description": "Personalized 1-on-1 online English tutoring for conversational fluency, business communication, and IELTS writing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
