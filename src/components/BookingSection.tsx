@@ -1,12 +1,13 @@
 import { Mail, MessageCircle } from 'lucide-react';
 import { CONTACT_INFO } from '../data/tutoringData';
-import { SiteTranslation } from '../data/translations';
+import { Language, SiteTranslation } from '../data/translations';
 
 interface BookingSectionProps {
   t: SiteTranslation['contact'];
+  language: Language;
 }
 
-export function BookingSection({ t }: BookingSectionProps) {
+export function BookingSection({ t, language }: BookingSectionProps) {
   return (
     <section id="contact" className="bg-[var(--color-paper)] py-[72px] md:py-[82px]">
       <div className="w-[min(1120px,90%)] mx-auto">
@@ -18,7 +19,15 @@ export function BookingSection({ t }: BookingSectionProps) {
             className="inline-flex w-full max-w-[320px] sm:w-auto sm:max-w-none items-center justify-center gap-2.5 px-[26px] py-3.5 min-h-11 rounded-full bg-[var(--color-sage-dark)] hover:bg-[var(--color-sage-hover)] text-white text-[0.92rem] font-semibold text-center leading-snug transition-all duration-150 hover:-translate-y-px whitespace-normal sm:whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-sage-dark)]"
           >
             <MessageCircle className="w-4 h-4" aria-hidden="true" />
-            <span>{t.cta}</span>
+            {language === 'fr' ? (
+              <span>
+                <span className="block sm:hidden">Réservez votre séance</span>
+                <span className="block sm:hidden">d’essai gratuite</span>
+                <span className="hidden sm:inline">{t.cta}</span>
+              </span>
+            ) : (
+              <span>{t.cta}</span>
+            )}
           </a>
 
           <div className="flex justify-center gap-x-6 gap-y-3 flex-wrap mt-6 text-[0.94rem]">

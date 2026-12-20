@@ -62,7 +62,7 @@ export default function App() {
         <TestimonialsSection t={t.testimonials} isRtl={language === 'ar'} />
         <SuccessStorySection t={t.successStory} isRtl={language === 'ar'} />
         <MethodAndOutcomes t={t.whyNourish} />
-        <BookingSection t={t.contact} />
+        <BookingSection t={t.contact} language={language} />
       </main>
       <FaqAndFooter
         t={t.footer}
