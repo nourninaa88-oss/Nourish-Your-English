@@ -1,4 +1,4 @@
-import { MessageCircle } from 'lucide-react';
+import { Mail, MessageCircle } from 'lucide-react';
 import { CONTACT_INFO } from '../data/tutoringData';
 import { SiteTranslation } from '../data/translations';
 
@@ -26,8 +26,9 @@ export function BookingSection({ t }: BookingSectionProps) {
               href={CONTACT_INFO.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[var(--color-sage-dark)] hover:text-[var(--color-lav-dark)] font-semibold border-b border-[#b7c4b0] pb-0.5 transition-colors duration-150"
+              className="inline-flex items-center gap-2 text-[var(--color-sage-dark)] hover:text-[var(--color-lav-dark)] font-semibold border-b border-[#b7c4b0] pb-0.5 transition-colors duration-150"
             >
+              <MessageCircle className="w-4 h-4" aria-hidden="true" />
               {t.whatsappLabel}{' '}
               <span dir="ltr" className="inline-block">
                 {CONTACT_INFO.whatsappDisplay}
@@ -35,8 +36,9 @@ export function BookingSection({ t }: BookingSectionProps) {
             </a>
             <a
               href={`mailto:${CONTACT_INFO.email}`}
-              className="text-[var(--color-sage-dark)] hover:text-[var(--color-lav-dark)] font-semibold border-b border-[#b7c4b0] pb-0.5 transition-colors duration-150"
+              className="inline-flex items-center gap-2 text-[var(--color-sage-dark)] hover:text-[var(--color-lav-dark)] font-semibold border-b border-[#b7c4b0] pb-0.5 transition-colors duration-150"
             >
+              <Mail className="w-4 h-4" aria-hidden="true" />
               {t.emailLabel}{' '}
               <span dir="ltr" className="inline-block">
                 {CONTACT_INFO.email}
