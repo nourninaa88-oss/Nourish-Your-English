@@ -29,7 +29,7 @@ export function BookingSection({ t }: BookingSectionProps) {
               className="inline-flex items-center gap-2 text-[var(--color-sage-dark)] hover:text-[var(--color-lav-dark)] font-semibold border-b border-[#b7c4b0] pb-0.5 transition-colors duration-150"
             >
               <MessageCircle className="w-4 h-4" aria-hidden="true" />
-              {t.whatsappLabel}{' '}
+              <span className="hidden sm:inline">{t.whatsappLabel}</span>
               <span dir="ltr" className="inline-block">
                 {CONTACT_INFO.whatsappDisplay}
               </span>
@@ -39,7 +39,7 @@ export function BookingSection({ t }: BookingSectionProps) {
               className="inline-flex items-center gap-2 text-[var(--color-sage-dark)] hover:text-[var(--color-lav-dark)] font-semibold border-b border-[#b7c4b0] pb-0.5 transition-colors duration-150"
             >
               <Mail className="w-4 h-4" aria-hidden="true" />
-              {t.emailLabel}{' '}
+              <span className="hidden sm:inline">{t.emailLabel}</span>
               <span dir="ltr" className="inline-block">
                 {CONTACT_INFO.email}
               </span>
